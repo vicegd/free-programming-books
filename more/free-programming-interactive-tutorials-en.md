@@ -321,6 +321,7 @@
 * [CodeCombat](http://codecombat.com) - Python, JavaScript, CoffeeScript, Clojure, Lua, Io
 * [Codility](https://codility.com/programmers/)
 * [Introduction to the Coding Interview Prep Algorithms](https://www.freecodecamp.org/learn/coding-interview-prep/#algorithms) - freeCodeCamp
+* [Learn Algorithms](https://learnalgorithms.dev) - Interactive algorithms course with in-browser code execution (Java, Python, JavaScript, Llano) and 102 step-by-step visualizations
 * [Learn Blazingly Fast](https://learnblazinglyfast.tech) - Interactive CS, Algorithm & Machine Learning Visualizations
 * [Libre Academy](https://libre.academy) - Rust, Python, JavaScript, TypeScript, Go, Zig, and 20+ more
 * [Python Tutor](https://pythontutor.com) - Python, Java, JavaScript, TypeScript, Ruby, C, C++
